@@ -46,6 +46,6 @@ HTML, CSS e JavaScript, empacotados em um app Android (WebView, Java). Design no
 - Mapa e localização
 
 ## Autoria
-**[Seu nome]** — [seu papel: ideia, design no Figma etc.]
+**[Maxwell Wilhames Araujo Lobato]**
 
 Desenvolvido com auxílio de IA (Claude).
